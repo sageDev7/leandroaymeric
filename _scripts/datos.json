@@ -1,0 +1,14 @@
+{
+  "sitio": "Leandro Aymeric",
+  "titulo_corto": "Leandro Aymeric",
+  "responsable": "el Dr. Leandro Aymeric, abogado penalista",
+  "domicilio": "Provincia de Buenos Aires, Argentina",
+  "email": "estudioaymeric@gmail.com",
+  "telefono": "+54 9 11 3132-3835",
+  "persona": "nosotros",
+  "formulario": false,
+  "terceros": ["<b>Calendly</b>, si elegís reservar un horario desde la agenda online.", "<b>Instagram</b> (Meta Platforms), al que enlaza el sitio."],
+  "btn": "btn-ivory",
+  "theme_color": "#090D15",
+  "css": {"fondo": "var(--navy)", "fondo_hero": "var(--ink)", "texto_hero": "var(--white)", "acento": "var(--ivory)", "muted": "var(--text)", "titulos": "var(--head)"}
+}
