@@ -477,3 +477,19 @@ body.nav-open .mnav-ov{opacity:1;visibility:visible}
 .legal-hero{background:radial-gradient(50% 90% at 50% 0%,rgba(217,198,160,.08),transparent 70%),radial-gradient(60% 90% at 100% 100%,rgba(44,56,78,.5),transparent 70%),linear-gradient(160deg,#172031,var(--navy-2) 60%)}
 .nf{background:radial-gradient(50% 80% at 50% 0%,rgba(217,198,160,.07),transparent 70%),radial-gradient(60% 90% at 100% 100%,rgba(44,56,78,.5),transparent 70%),linear-gradient(160deg,#172031,var(--navy-2) 45%,var(--navy))}
 @media (max-width:768px){.legal-hero .wrap,.legal-in,.nf .wrap{max-width:none}}
+
+
+.hero-24{display:flex;align-items:center;justify-content:center;gap:.6em;width:100%;max-width:31.5rem;min-height:54px;margin-top:.75rem;padding:0 1.2rem;background:rgba(9,13,21,.55);border:1px solid rgba(217,198,160,.2);border-top:2px solid var(--ivory);font-size:.76rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;color:var(--white);transition:background .5s var(--ease),border-color .5s var(--ease)}
+.hero-24 b{color:var(--ivory);font-weight:700}
+.hero-24:hover{background:rgba(24,34,52,.85);border-color:rgba(217,198,160,.45)}
+.hero-urg{display:none}
+.urg-dot{width:7px;height:7px;border-radius:50%;background:var(--ivory);flex:none}
+.urg-dot::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:1px solid var(--ivory);animation:urg 2.2s ease-out infinite}
+.hero-urg .urg-dot{position:relative}
+@keyframes urg{from{transform:scale(.6);opacity:.9}to{transform:scale(1.45);opacity:0}}
+@media (prefers-reduced-motion:reduce){.urg-dot::after{animation:none;opacity:0}}
+@media (max-width:768px){
+  .hero-24{max-width:300px;font-size:.66rem;letter-spacing:.12em}
+  .hero-urg{display:inline-flex;align-items:center;gap:.7rem;margin-top:1.15rem;font-size:.68rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--text)}
+  .hero-urg b{color:var(--ivory);font-weight:700}
+}
