@@ -106,15 +106,15 @@ body.nav-open .mnav-ov{opacity:1;visibility:visible}
 .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,13,21,.35) 0%,transparent 20%,transparent 70%,rgba(9,13,21,.6) 100%)}
 .hero-in{flex:1;display:grid;grid-template-columns:1.08fr .92fr;gap:2rem;align-items:center;padding-top:var(--hdr);min-height:0}
 .hero-txt{position:relative;z-index:3;padding-bottom:2rem}
-.hero-h1{font-size:clamp(2.2rem,3.3vw,3.05rem);line-height:1.18;letter-spacing:-.012em}
+.hero-h1{font-size:clamp(1.95rem,2.75vw,2.4rem);line-height:1.18;letter-spacing:-.012em}
 .hero-h1 span{white-space:nowrap}
 .hero-h1 span{display:block;color:var(--ivory)}
 .hero-sub{margin-top:1.5rem;max-width:31.5rem;font-size:1.1rem;color:var(--text)}
 .hero-ctas{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;max-width:31.5rem;margin-top:2.3rem}
 .hero-ctas .btn{padding:0 .9rem;letter-spacing:.12em}
 .hero-fig{position:relative;align-self:stretch;min-height:0}
-.hero-fig picture{position:absolute;left:50%;bottom:0;height:94%;transform:translateX(-50%);z-index:2}
-.hero-foto{height:100%;width:auto;max-width:none;-webkit-mask-image:linear-gradient(180deg,#000 78%,transparent 100%);mask-image:linear-gradient(180deg,#000 78%,transparent 100%);filter:drop-shadow(0 30px 60px rgba(0,0,0,.45));animation:rise 1.2s .25s var(--ease) both}
+.hero-fig picture{position:absolute;left:50%;bottom:0;height:94%;transform:translateX(-50%);z-index:2;filter:drop-shadow(0 30px 60px rgba(0,0,0,.45))}
+.hero-foto{height:100%;width:auto;max-width:none;-webkit-mask-image:linear-gradient(180deg,#000 78%,transparent 100%);mask-image:linear-gradient(180deg,#000 78%,transparent 100%);animation:rise 1.2s .25s var(--ease) both}
 
 /* DOCE: doce varillas, como el estrado del jurado */
 .doce{position:absolute;left:50%;bottom:0;transform:translateX(-50%);display:flex;align-items:flex-end;gap:16px;height:84%;z-index:1;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
@@ -379,7 +379,7 @@ body.nav-open .mnav-ov{opacity:1;visibility:visible}
   .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:60%;z-index:2;pointer-events:none;background:linear-gradient(180deg,transparent 0%,rgba(9,13,21,.72) 28%,rgba(9,13,21,.88) 60%,rgba(9,13,21,.92) 100%)}
   .hdr::after{display:none}
   .hero-fig{-webkit-mask-image:linear-gradient(180deg,#000 42%,rgba(0,0,0,.3) 68%,transparent 90%);mask-image:linear-gradient(180deg,#000 42%,rgba(0,0,0,.3) 68%,transparent 90%)}
-  .hero-fig picture{height:100%;transform:translateX(-42%)}
+  .hero-fig picture{height:100%;transform:translateX(-47.5%)}
   .hero-foto{-webkit-mask-image:none;mask-image:none}
   .doce{height:88%;gap:9px;opacity:.8}
   .doce i{width:20px}
